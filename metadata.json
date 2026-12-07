@@ -1,0 +1,6 @@
+{
+  "name": "Vihaan & Anaya — Wedding Invitation",
+  "description": "An interactive royal Udaipur wedding invitation for Vihaan Kapoor and Anaya Shah featuring hinged doors, parting silk curtains, a scratch-to-reveal heart, event schedule, countdown, photo moments, RSVP, and butterfly blessings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
